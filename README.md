@@ -49,6 +49,13 @@ Some of the projects showcased on this portfolio include:
 - **Campus Cable Planner** – A mapping-based application for calculating campus distances and estimating cable installation costs.
 - **Digital Ammeter** – An electrical circuit project featuring bidirectional current measurement and safety alerts.
 
+## 🏆 Achievements & Participation
+- Finalist – TAKE-OFF Programming Contest, 2026
+- Top IELTS Scorer – IDP Education Bangladesh, 2026
+- Participant – NASA Space Apps Challenge, 2025 & 2026
+- Runners-up – Board of Intermediate and Secondary Education Mymensingh Debate Competition, 2023
+- Participant – Type-Trek and Prompt Battle, DIU CPC
+
 ## 🔗 Connect With Me
 
 - **GitHub:** [iamar05](https://github.com/iamar05)
