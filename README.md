@@ -1,124 +1,62 @@
-# Portfolio
-# Hi, I'm Abidur Rahman! 👋
+# Abidur Rahman | Personal Portfolio
 
-### CSE Student @ Daffodil International University | Aspiring Software Engineer | AI & Game Development Enthusiast
+A personal portfolio website showcasing my academic journey, technical skills, projects, achievements, and extracurricular experiences.
 
-I'm a Computer Science and Engineering student passionate about building practical solutions through technology. I enjoy programming, solving problems, and exploring emerging technologies, particularly Artificial Intelligence, Machine Learning, Robotics, and Game Development.
+Built to establish my professional online presence and document my growth as a Computer Science and Engineering student.
 
-Currently, I'm focused on strengthening my programming fundamentals and developing real-world projects through hands-on experience.
+## 🌐 Live Preview
 
----
+**[Visit My Portfolio](https://sites.google.com/view/iamar05/portfolio)**
 
-## 🚀 About Me
+## 📌 About the Project
 
-- 🎓 Pursuing B.Sc. in Computer Science & Engineering at **Daffodil International University**.
-- 💻 Interested in Software Development, AI, Machine Learning, and Game Development.
-- 🧠 Currently strengthening my programming and problem-solving skills.
-- 🏆 Executive Member of the Research Wing at DIU Computer and Programming Club.
-- 🤝 Actively involved in university clubs, volunteering, and technology events.
-- 🎯 Aspiring to become a skilled software engineer and contribute to innovative projects.
+This is my personal portfolio website, designed to present my background, interests, and work in one place. It highlights my journey in Computer Science and Engineering, my programming projects, and my involvement in different technical and extracurricular activities.
 
----
+The portfolio also serves as a platform to connect with developers, recruiters, and other technology enthusiasts.
 
-## 🛠️ Technical Skills
+## ✨ Features
 
-**Programming Languages**
-- C
-- Python
-- JavaScript
-- TypeScript
+- **About Me:** Personal introduction, interests, and career goals.
+- **Education:** Academic background and qualifications.
+- **Technical Skills:** Programming, problem-solving, and other relevant skills.
+- **Projects:** Showcase of academic and personal projects.
+- **Experience:** Organizational roles, leadership, and volunteering activities.
+- **Achievements:** Programming contests, competitions, and other accomplishments.
+- **Resume:** Direct access to my resume.
+- **Contact & Social Links:** Easy access to my professional profiles.
 
-**Web Development**
-- HTML
-- CSS
-- React
+## 🎨 Design Highlights
 
-**Other Skills**
-- Data Structures & Algorithms
-- Problem Solving
-- Data Analysis
-- Microsoft Office
-- Canva
+- Modern Neo-Brutalist design approach.
+- Dark-themed interface with a Sky Mist-inspired accent palette.
+- Space Grotesk, Inter, and JetBrains Mono typography.
+- Bordered content cards and a structured layout.
+- Subtle animations and a dotted background.
+- Clean and consistent visual presentation.
 
-**Soft Skills**
-- Leadership & Teamwork
-- Communication
-- Public Speaking
-- Presentation
-- Event Management
+## 🧑‍💻 About Me
 
----
+I'm **Abidur Rahman**, a Computer Science and Engineering student at Daffodil International University, Bangladesh.
 
-## 💻 Featured Projects
+I'm passionate about software development, artificial intelligence, game development, and problem-solving. I enjoy exploring new technologies and building practical projects to strengthen my technical skills.
 
-### 1. Campus Cable Planner
-A mapping-based application that calculates distances between campus buildings and estimates cable installation costs using graph algorithms.
+## 📂 Projects Featured
 
-**Technologies:** TypeScript, JavaScript, React, HTML, CSS
+Some of the projects showcased on this portfolio include:
 
-🔗 [Live Project](https://campusplannerdiu.vercel.app/)
+- **Bank Management System** – A console-based banking application developed in C.
+- **Medicine Stock Management System** – An inventory management project using Data Structures.
+- **Campus Cable Planner** – A mapping-based application for calculating campus distances and estimating cable installation costs.
+- **Digital Ammeter** – An electrical circuit project featuring bidirectional current measurement and safety alerts.
 
-### 2. Medicine Stock Management System
-A console-based inventory management system developed in C using three fundamental data structures.
+## 🔗 Connect With Me
 
-- Hash Table for efficient medicine searching.
-- Min-Heap for expiry date management.
-- Queue for FIFO-based restocking requests.
-
-🔗 [View Repository](https://github.com/iamar05/Pharmacy-Management-System)
-
-### 3. Bank Management System
-A console-based banking application developed in C that supports account creation, account searching, deposits, withdrawals, and file-based data storage.
-
-**Technologies:** C, Structures, Arrays, File Handling
-
-🔗 [View Repository](https://github.com/iamar05/Bank-Management-System)
-
-### 4. Digital Ammeter with Safety Measures
-An electrical circuit project designed to measure bidirectional current flow and provide an audible buzzer alert when the current exceeds the safe measurement limit.
-
----
-
-## 💼 Experience & Leadership
-
-- **Executive Member, Research Wing** – DIU Computer and Programming Club
-- **General Member** – DIU Volunteer Service Club
-- **General Member** – DIU Debating Society
-- **Former House Prefect** – Cantonment Public School and College, Momenshahi
-
-Actively involved in programming contests, technology events, volunteering activities, and student community initiatives.
-
----
-
-## 🏆 Achievements & Participation
-
-- Finalist – TAKE-OFF Programming Contest, 2026
-- Top IELTS Scorer – IDP Education Bangladesh, 2026
-- Participant – NASA Space Apps Challenge, 2025 & 2026
-- Runners-up – Board of Intermediate and Secondary Education Mymensingh Debate Competition, 2023
-- Participant – Type-Trek and Prompt Battle, DIU CPC
-
----
-
-## 🎓 Education
-
-| Qualification | Institution | Result |
-|---|---|---|
-| B.Sc. in CSE (Ongoing) | Daffodil International University | SGPA: 3.45 |
-| HSC (2024) | Cantonment Public School and College Momenshahi | GPA: 5.00 |
-| SSC (2022) | Progressive Model School | GPA: 5.00 |
-
----
-
-## 🌐 Connect With Me
-
-- **GitHub:** [@iamar05](https://github.com/iamar05)
+- **GitHub:** [iamar05](https://github.com/iamar05)
 - **LinkedIn:** [Abidur Rahman](https://www.linkedin.com/in/iamar05/)
 - **Email:** abidur73401@gmail.com
-- **Location:** Dhaka, Bangladesh
 
 ---
 
-⭐ *Always learning, building, and exploring new possibilities through technology.*
-
-Thanks for visiting my profile!
+<p align="center">
+  Designed and maintained by <strong>Abidur Rahman</strong>
+</p>
